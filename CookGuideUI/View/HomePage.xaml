@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CookGuideUI.View.HomePage"
+             xmlns:local="clr-namespace:CookGuideUI.ViewModel"
+             xmlns:models="clr-namespace:CookGuideUI.Model"
+             x:DataType="local:HomeViewModel"
+             Title="HomePage"
+             >
+
+    <Grid RowDefinitions="Auto,0.90*"  Margin="20, 20, 20, 0">
+        <Frame Grid.Row="0" CornerRadius="10" HeightRequest="40" Padding="-1" BackgroundColor="#fff">
+            <SearchBar Text="{Binding NameSearch}" Placeholder="Tên món ăn..." FontSize="16" TextColor="#003" VerticalOptions="Center" HorizontalOptions="Center"/>
+        </Frame>
+        <ScrollView Grid.Row="1" Orientation="Vertical" VerticalScrollBarVisibility="Never" Margin="0, 20, 0, 0">
+            <StackLayout Orientation="Vertical">
+                <VerticalStackLayout>
+                    <Label Text="Chọn nguyên liệu" FontSize="16" FontAttributes="Bold" TextColor="#003" Margin="0, 0, 0,20"/>
+                    <CollectionView HeightRequest="100" SelectedItem="{Binding SelectMaterial}" ItemsSource="{Binding Material}" SelectionMode="Single" SelectionChangedCommand="{Binding SelectedMaterialCommand}" SelectionChangedCommandParameter="{Binding .}">
+                        <CollectionView.ItemsLayout>
+                            <GridItemsLayout Orientation="Horizontal" Span="2" HorizontalItemSpacing="10" VerticalItemSpacing="10"/>
+                        </CollectionView.ItemsLayout>
+                        <CollectionView.ItemTemplate>
+                            <DataTemplate>
+                                <Border BackgroundColor="Transparent" Padding="10" Stroke="#ee8833" StrokeShape="RoundRectangle 10">
+                                    <Label Text="{Binding .}" FontSize="16" VerticalOptions="Center"/>
+                                </Border>
+                            </DataTemplate>
+                        </CollectionView.ItemTemplate>
+                    </CollectionView>
+                </VerticalStackLayout>
+
+                <VerticalStackLayout Margin="0,20,0,0">
+                    <Label Text="Món ăn" FontSize="16" FontAttributes="Bold" TextColor="#003" Margin="0, 0, 0,20"/>
+                    <CollectionView VerticalOptions="FillAndExpand" ItemsSource="{Binding Dishes}" SelectionMode="Single" SelectedItem="{Binding SelectDishes}" SelectionChangedCommand="{Binding GotoDishesDetailPageCommand}" SelectionChangedCommandParameter="{Binding .}">
+                        <CollectionView.ItemsLayout>
+                            <GridItemsLayout Orientation="Vertical" Span="2" HorizontalItemSpacing="10" VerticalItemSpacing="10"/>
+                        </CollectionView.ItemsLayout>
+                        <CollectionView.ItemTemplate>
+                            <DataTemplate x:DataType="{x:Type models:DishesModel}">
+                                <Border Stroke="#ccc" BackgroundColor="White" Padding="0, 0, 0, 10" StrokeThickness="1" StrokeShape="RoundRectangle 10">
+                                    <VerticalStackLayout>
+                                        <Image Source="{Binding Image}" Aspect="AspectFill" VerticalOptions="Start" MaximumHeightRequest="100"/>
+                                        <Label Text="{Binding NameDishes}" Margin="10,10,10,0" FontSize="16" HorizontalOptions="Center"/>
+                                    </VerticalStackLayout>
+                                </Border>
+                            </DataTemplate>
+                        </CollectionView.ItemTemplate>
+                    </CollectionView>
+                </VerticalStackLayout>
+            </StackLayout>
+        </ScrollView>
+    </Grid>
+</ContentPage>

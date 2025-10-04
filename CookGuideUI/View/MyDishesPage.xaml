@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CookGuideUI.View.MyDishesPage"
+             xmlns:local="clr-namespace:CookGuideUI.ViewModel"
+             xmlns:models="clr-namespace:CookGuideUI.Model"
+             x:DataType="local:MyDishesViewModel"
+             Title="MyDishesPage">
+    <Grid RowDefinitions="60,.90*"  Margin="20, 0, 20, 0">
+        <FlexLayout Grid.Row="0" AlignItems="Center" Direction="Row">
+            <AbsoluteLayout HeightRequest="30" WidthRequest="30" >
+                <Frame Padding="0" BorderColor="Transparent" AbsoluteLayout.LayoutBounds="0, 0, 30, 30" >
+                    <Image Source="back.png" Aspect="AspectFill" />
+                </Frame>
+                <Button AbsoluteLayout.LayoutBounds="0, 0, 30, 30" Background="Transparent" Command="{Binding GotoProfilePageCommand}" />
+            </AbsoluteLayout>
+            <Label FlexLayout.Grow="1" Text="MÓN ĂN CỦA TÔI" FontSize="16" FontAttributes="Bold" TextColor="#FF8C00" Margin="-20, 0, 0, 0"  HorizontalOptions="Center"/>
+        </FlexLayout>
+
+        <CollectionView Grid.Row="1"  Margin="0, 20, 0, 0" ItemsSource="{Binding Dishes}" SelectionMode="Single" SelectedItem="{Binding SelectDishes}" SelectionChangedCommand="{Binding GotoDishesDetailPageCommand}" VerticalOptions="FillAndExpand">
+            <CollectionView.ItemsLayout>
+                <GridItemsLayout Orientation="Vertical" Span="2" HorizontalItemSpacing="10" VerticalItemSpacing="10" />
+            </CollectionView.ItemsLayout>
+            <CollectionView.ItemTemplate>
+                <DataTemplate x:DataType="{x:Type models:DishesModel}">
+                    <Border Stroke="#ccc" BackgroundColor="White" Padding="0, 0, 0, 10" WidthRequest="160" StrokeThickness="1" StrokeShape="RoundRectangle 10">
+                        <VerticalStackLayout>
+                            <Image Source="{Binding Image}" Aspect="AspectFill" VerticalOptions="Start" MaximumHeightRequest="100"/>
+                            <Label Text="{Binding NameDishes}" Margin="10,10,10,0" FontSize="16" HorizontalOptions="Center"/>
+                        </VerticalStackLayout>
+                    </Border>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+    </Grid>
+</ContentPage>

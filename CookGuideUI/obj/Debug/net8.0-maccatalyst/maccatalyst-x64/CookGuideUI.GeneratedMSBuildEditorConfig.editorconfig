@@ -1,0 +1,113 @@
+is_global = true
+build_property.EnableAotAnalyzer = 
+build_property.EnableSingleFileAnalyzer = 
+build_property.EnableTrimAnalyzer = false
+build_property.IncludeAllContentForSelfExtract = 
+build_property.TargetFramework = net8.0-maccatalyst
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = false
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = CookGuideUI
+build_property.ProjectDir = E:\HocTap\Nam3\HK2\LTTBDD\BTL_LTTBDD\CookGuide\CookGuideUI\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+
+[E:/HocTap/Nam3/HK2/LTTBDD/BTL_LTTBDD/CookGuide/CookGuideUI/App.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = CookGuideUI.App.xaml
+build_metadata.AdditionalFiles.TargetPath = App.xaml
+build_metadata.AdditionalFiles.RelativePath = App.xaml
+
+[E:/HocTap/Nam3/HK2/LTTBDD/BTL_LTTBDD/CookGuide/CookGuideUI/AppShell.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = CookGuideUI.AppShell.xaml
+build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
+build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
+
+[E:/HocTap/Nam3/HK2/LTTBDD/BTL_LTTBDD/CookGuide/CookGuideUI/MainPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = CookGuideUI.MainPage.xaml
+build_metadata.AdditionalFiles.TargetPath = MainPage.xaml
+build_metadata.AdditionalFiles.RelativePath = MainPage.xaml
+
+[E:/HocTap/Nam3/HK2/LTTBDD/BTL_LTTBDD/CookGuide/CookGuideUI/Resources/Styles/Colors.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = CookGuideUI.Resources.Styles.Colors.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Colors.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Colors.xaml
+
+[E:/HocTap/Nam3/HK2/LTTBDD/BTL_LTTBDD/CookGuide/CookGuideUI/Resources/Styles/Styles.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = CookGuideUI.Resources.Styles.Styles.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Styles.xaml
+
+[E:/HocTap/Nam3/HK2/LTTBDD/BTL_LTTBDD/CookGuide/CookGuideUI/View/ChangePassPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = CookGuideUI.View.ChangePassPage.xaml
+build_metadata.AdditionalFiles.TargetPath = View\ChangePassPage.xaml
+build_metadata.AdditionalFiles.RelativePath = View\ChangePassPage.xaml
+
+[E:/HocTap/Nam3/HK2/LTTBDD/BTL_LTTBDD/CookGuide/CookGuideUI/View/DishesAddPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = CookGuideUI.View.DishesAddPage.xaml
+build_metadata.AdditionalFiles.TargetPath = View\DishesAddPage.xaml
+build_metadata.AdditionalFiles.RelativePath = View\DishesAddPage.xaml
+
+[E:/HocTap/Nam3/HK2/LTTBDD/BTL_LTTBDD/CookGuide/CookGuideUI/View/DishesDetailPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = CookGuideUI.View.DishesDetailPage.xaml
+build_metadata.AdditionalFiles.TargetPath = View\DishesDetailPage.xaml
+build_metadata.AdditionalFiles.RelativePath = View\DishesDetailPage.xaml
+
+[E:/HocTap/Nam3/HK2/LTTBDD/BTL_LTTBDD/CookGuide/CookGuideUI/View/ForgotPassPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = CookGuideUI.View.ForgotPassPage.xaml
+build_metadata.AdditionalFiles.TargetPath = View\ForgotPassPage.xaml
+build_metadata.AdditionalFiles.RelativePath = View\ForgotPassPage.xaml
+
+[E:/HocTap/Nam3/HK2/LTTBDD/BTL_LTTBDD/CookGuide/CookGuideUI/View/HomePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = CookGuideUI.View.HomePage.xaml
+build_metadata.AdditionalFiles.TargetPath = View\HomePage.xaml
+build_metadata.AdditionalFiles.RelativePath = View\HomePage.xaml
+
+[E:/HocTap/Nam3/HK2/LTTBDD/BTL_LTTBDD/CookGuide/CookGuideUI/View/MyDishesPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = CookGuideUI.View.MyDishesPage.xaml
+build_metadata.AdditionalFiles.TargetPath = View\MyDishesPage.xaml
+build_metadata.AdditionalFiles.RelativePath = View\MyDishesPage.xaml
+
+[E:/HocTap/Nam3/HK2/LTTBDD/BTL_LTTBDD/CookGuide/CookGuideUI/View/ProfilePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = CookGuideUI.View.ProfilePage.xaml
+build_metadata.AdditionalFiles.TargetPath = View\ProfilePage.xaml
+build_metadata.AdditionalFiles.RelativePath = View\ProfilePage.xaml
+
+[E:/HocTap/Nam3/HK2/LTTBDD/BTL_LTTBDD/CookGuide/CookGuideUI/View/SigninPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = CookGuideUI.View.SigninPage.xaml
+build_metadata.AdditionalFiles.TargetPath = View\SigninPage.xaml
+build_metadata.AdditionalFiles.RelativePath = View\SigninPage.xaml
+
+[E:/HocTap/Nam3/HK2/LTTBDD/BTL_LTTBDD/CookGuide/CookGuideUI/View/SignupPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = CookGuideUI.View.SignupPage.xaml
+build_metadata.AdditionalFiles.TargetPath = View\SignupPage.xaml
+build_metadata.AdditionalFiles.RelativePath = View\SignupPage.xaml
+
+[E:/HocTap/Nam3/HK2/LTTBDD/BTL_LTTBDD/CookGuide/CookGuideUI/View/UpdateInfoPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = CookGuideUI.View.UpdateInfoPage.xaml
+build_metadata.AdditionalFiles.TargetPath = View\UpdateInfoPage.xaml
+build_metadata.AdditionalFiles.RelativePath = View\UpdateInfoPage.xaml
+
+[E:/HocTap/Nam3/HK2/LTTBDD/BTL_LTTBDD/CookGuide/CookGuideUI/View/WishListPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = CookGuideUI.View.WishListPage.xaml
+build_metadata.AdditionalFiles.TargetPath = View\WishListPage.xaml
+build_metadata.AdditionalFiles.RelativePath = View\WishListPage.xaml

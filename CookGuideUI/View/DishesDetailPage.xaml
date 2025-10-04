@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CookGuideUI.View.DishesDetailPage"
+             xmlns:local="clr-namespace:CookGuideUI.ViewModel"
+             x:DataType="local:DishesDetailViewModel"
+             Title="DishesDetailPage">
+    <ScrollView>
+        <Grid RowDefinitions="60, Auto, Auto, Auto" Margin="20, 0, 20, 30" >
+            <AbsoluteLayout Grid.Row="0" HeightRequest="30" WidthRequest="30" HorizontalOptions="Start">
+                <Frame Padding="0" BorderColor="Transparent" AbsoluteLayout.LayoutBounds="0, 0, 30, 30" >
+                    <Image Source="back.png" Aspect="AspectFill" />
+                </Frame>
+                <Button AbsoluteLayout.LayoutBounds="0, 0, 30, 30" Background="Transparent" Command="{Binding GotoPreviousPageCommand}" />
+            </AbsoluteLayout>
+            
+            <StackLayout Grid.Row="1" Orientation="Vertical" Spacing="20">                
+                <Frame Padding="0" BorderColor="Transparent">
+                    <Image x:Name="img" Source="{Binding Dishes.Image}" Aspect="AspectFill" MaximumHeightRequest="300"/>
+                </Frame>
+                <Label x:Name="ten" Text="{Binding Dishes.NameDishes}" FontSize="20" TextTransform="Uppercase" FontAttributes="Bold" TextColor="#FF8C00"/>
+            </StackLayout>
+
+            <StackLayout Grid.Row="2" Orientation="Vertical" Margin="0, 40, 0, 40" Spacing="20">
+                <VerticalStackLayout Spacing="20">
+                    <Label Text="NGUYÊN LIỆU" FontSize="20" FontAttributes="Bold" TextColor="Black"/>
+                    <Label FontSize="16" TextColor="#003" Text="{Binding Dishes.Materials}"/>
+                </VerticalStackLayout>
+                <VerticalStackLayout Spacing="20">                    
+                    <Label Text="Cách làm" FontSize="20" FontAttributes="Bold" TextColor="Black"/>
+                    <Label HorizontalTextAlignment="Start" FontSize="16" Text="{Binding Dishes.Steps}"/>
+                </VerticalStackLayout>
+            </StackLayout>
+            
+            <StackLayout Grid.Row="3" Orientation="Vertical" Spacing="20">
+                <Button  Text="Lưu lại món ăn" FontSize="16" TextColor="White" BorderColor="White" 
+                         Background="#ee8833" FontAttributes="Bold" IsVisible="{Binding DishesAdd}" Command="{Binding AddDisheToListCommand}"/>
+                <Button  Text="Xóa món ăn khỏi danh sách đã lưu" FontSize="16" TextColor="#ff6666" BorderWidth="1" BorderColor="#ff6666" 
+                         Background="White" FontAttributes="Bold" IsVisible="{Binding DishesRemove}" Command="{Binding RemoveDisheToListCommand}"/>
+                <Button  Text="Trở lại trang chủ" FontSize="16" TextColor="#ee8833" BorderColor="#ee8833" 
+                         Background="#fff" CornerRadius="10" BorderWidth="1" Command="{Binding GotoPreviousPageCommand}"/>
+            </StackLayout>
+        </Grid>
+    </ScrollView>
+</ContentPage>

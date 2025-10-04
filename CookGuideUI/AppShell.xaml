@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="CookGuideUI.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:CookGuideUI"
+    xmlns:views="clr-namespace:CookGuideUI.View"
+    Shell.FlyoutBehavior="Disabled"
+    Title="CookGuideUI">
+
+
+    <ShellContent
+        Title="SigninPage"
+        ContentTemplate="{DataTemplate views:SigninPage}"
+        Shell.NavBarIsVisible="False"
+        Shell.FlyoutItemIsVisible="False"
+        Route="SigninPage" />
+
+    <TabBar Shell.NavBarIsVisible="False">
+        <Tab Icon="home.png">
+            <ShellContent            
+                ContentTemplate="{DataTemplate views:HomePage}"
+                Route="HomePage" />
+        </Tab>
+        <Tab Icon="add.png">
+            <ShellContent                
+                ContentTemplate="{DataTemplate views:DishesAddPage}"
+                Route="DishesAddPage" />
+        </Tab>
+        <!--<Tab Icon="home.png">
+            <ShellContent            
+                ContentTemplate="{DataTemplate views:HomePage}"
+                Route="HomePage" />
+        </Tab>-->
+        <Tab Icon="user.png">
+            <ShellContent                
+                ContentTemplate="{DataTemplate views:ProfilePage}"
+                Route="ProfilePage" />
+        </Tab>
+    </TabBar>
+
+    <!--<ShellContent
+        Title="SigninPage"
+        ContentTemplate="{DataTemplate views:SigninPage}"
+        Shell.NavBarIsVisible="False"
+        Shell.FlyoutItemIsVisible="False"
+        Route="SigninPage" />-->
+
+    <ShellContent
+        Title="DishesDetailPage"
+        ContentTemplate="{DataTemplate views:DishesDetailPage}"
+        Shell.NavBarIsVisible="False"
+        Shell.FlyoutItemIsVisible="False"
+        Route="DishesDetailPage" />
+
+    <ShellContent
+        Title="UpdateInfoPage"
+        ContentTemplate="{DataTemplate views:UpdateInfoPage}"
+        Shell.NavBarIsVisible="False"
+        Shell.FlyoutItemIsVisible="False"
+        Route="UpdateInfoPage" />
+
+    <ShellContent
+        Title="MyDishesPage"
+        ContentTemplate="{DataTemplate views:MyDishesPage}"
+        Shell.NavBarIsVisible="False"
+        Shell.FlyoutItemIsVisible="False"
+        Route="MyDishesPage" />
+
+    <ShellContent
+        Title="ChangePassPage"
+        ContentTemplate="{DataTemplate views:ChangePassPage}"
+        Shell.NavBarIsVisible="False"
+        Shell.FlyoutItemIsVisible="False"
+        Route="ChangePassPage" />
+
+    <ShellContent
+        Title="WishListPage"
+        ContentTemplate="{DataTemplate views:WishListPage}"
+        Shell.NavBarIsVisible="False"
+        Shell.FlyoutItemIsVisible="False"
+        Route="WishListPage" />
+
+    <ShellContent
+        Title="SignupPage"
+        ContentTemplate="{DataTemplate views:SignupPage}"
+        Shell.NavBarIsVisible="False"
+        Shell.FlyoutItemIsVisible="False"
+        Route="SignupPage" />
+
+    <ShellContent
+        Title="ForgotPassPage"
+        ContentTemplate="{DataTemplate views:ForgotPassPage}"
+        Shell.NavBarIsVisible="False"
+        Shell.FlyoutItemIsVisible="False"
+        Route="ForgotPassPage" />
+
+</Shell>

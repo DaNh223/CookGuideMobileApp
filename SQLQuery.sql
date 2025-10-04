@@ -1,0 +1,6 @@
+﻿insert into Accounts(Email,Password) values('huuvinhhoctap@gmail.com','12345')
+insert into Users(Name,IDAccount) values(N'Nguyễn Hữu Vĩnh',1)
+insert into Dishes(NameDishes,Steps,Image,Materials,IDUser) values(N'Sữa chua','1. adcd, 2. dada','login.png',N'Sữa, Đường, Bơ ', 1)
+insert into Dishes(NameDishes,Steps,Image,Materials,IDUser) values(N'Trà đào','1. adcd, 2. dada','trungchien.jpg',N'Sữa, Đường, Bơ ', 1)
+insert into Dishes(NameDishes,Steps,Image,Materials,IDUser) values(N'Cơm tắm','1. adcd, 2. dada','trungchien.jpg',N'Sữa, Đường, Bơ ', 1)
+insert into Wishlists(IDDishes,IDUser) values(1,1)

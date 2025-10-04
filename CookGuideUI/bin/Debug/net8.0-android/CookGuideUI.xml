@@ -1,0 +1,456 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>CookGuideUI</name>
+    </assembly>
+    <members>
+        <member name="T:CookGuideUI.ViewModel.ChangePassViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.ChangePassViewModel.CurrentPass">
+            <inheritdoc cref="F:CookGuideUI.ViewModel.ChangePassViewModel.currentPass"/>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.ChangePassViewModel.NewPass">
+            <inheritdoc cref="F:CookGuideUI.ViewModel.ChangePassViewModel.newPass"/>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.ChangePassViewModel.CofirmNewPass">
+            <inheritdoc cref="F:CookGuideUI.ViewModel.ChangePassViewModel.cofirmNewPass"/>
+        </member>
+        <member name="F:CookGuideUI.ViewModel.ChangePassViewModel.gotoProfilePageCommand">
+            <summary>The backing field for <see cref="P:CookGuideUI.ViewModel.ChangePassViewModel.GotoProfilePageCommand"/>.</summary>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.ChangePassViewModel.GotoProfilePageCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CookGuideUI.ViewModel.ChangePassViewModel.GotoProfilePage"/>.</summary>
+        </member>
+        <member name="F:CookGuideUI.ViewModel.ChangePassViewModel.changePassCommand">
+            <summary>The backing field for <see cref="P:CookGuideUI.ViewModel.ChangePassViewModel.ChangePassCommand"/>.</summary>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.ChangePassViewModel.ChangePassCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CookGuideUI.ViewModel.ChangePassViewModel.ChangePass"/>.</summary>
+        </member>
+        <member name="T:CookGuideUI.ViewModel.DishesAddViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.DishesAddViewModel.ImagePath">
+            <inheritdoc cref="F:CookGuideUI.ViewModel.DishesAddViewModel.imagePath"/>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.DishesAddViewModel.NameDishes">
+            <inheritdoc cref="F:CookGuideUI.ViewModel.DishesAddViewModel.nameDishes"/>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.DishesAddViewModel.Material">
+            <inheritdoc cref="F:CookGuideUI.ViewModel.DishesAddViewModel.material"/>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.DishesAddViewModel.Steps">
+            <inheritdoc cref="F:CookGuideUI.ViewModel.DishesAddViewModel.steps"/>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.DishesAddViewModel.FileImage">
+            <inheritdoc cref="F:CookGuideUI.ViewModel.DishesAddViewModel.fileImage"/>
+        </member>
+        <member name="F:CookGuideUI.ViewModel.DishesAddViewModel.addDishesCommand">
+            <summary>The backing field for <see cref="P:CookGuideUI.ViewModel.DishesAddViewModel.AddDishesCommand"/>.</summary>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.DishesAddViewModel.AddDishesCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:CookGuideUI.ViewModel.DishesAddViewModel.AddDishes"/>.</summary>
+        </member>
+        <member name="F:CookGuideUI.ViewModel.DishesAddViewModel.getImageCommand">
+            <summary>The backing field for <see cref="P:CookGuideUI.ViewModel.DishesAddViewModel.GetImageCommand"/>.</summary>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.DishesAddViewModel.GetImageCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:CookGuideUI.ViewModel.DishesAddViewModel.GetImage"/>.</summary>
+        </member>
+        <member name="T:CookGuideUI.ViewModel.DishesDetailViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.DishesDetailViewModel.Dishes">
+            <inheritdoc cref="F:CookGuideUI.ViewModel.DishesDetailViewModel.dishes"/>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.DishesDetailViewModel.DishesAdd">
+            <inheritdoc cref="F:CookGuideUI.ViewModel.DishesDetailViewModel.dishesAdd"/>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.DishesDetailViewModel.DishesRemove">
+            <inheritdoc cref="F:CookGuideUI.ViewModel.DishesDetailViewModel.dishesRemove"/>
+        </member>
+        <member name="F:CookGuideUI.ViewModel.DishesDetailViewModel.gotoPreviousPageCommand">
+            <summary>The backing field for <see cref="P:CookGuideUI.ViewModel.DishesDetailViewModel.GotoPreviousPageCommand"/>.</summary>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.DishesDetailViewModel.GotoPreviousPageCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CookGuideUI.ViewModel.DishesDetailViewModel.GotoPreviousPage"/>.</summary>
+        </member>
+        <member name="F:CookGuideUI.ViewModel.DishesDetailViewModel.addDisheToListCommand">
+            <summary>The backing field for <see cref="P:CookGuideUI.ViewModel.DishesDetailViewModel.AddDisheToListCommand"/>.</summary>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.DishesDetailViewModel.AddDisheToListCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CookGuideUI.ViewModel.DishesDetailViewModel.AddDisheToList"/>.</summary>
+        </member>
+        <member name="F:CookGuideUI.ViewModel.DishesDetailViewModel.removeDisheToListCommand">
+            <summary>The backing field for <see cref="P:CookGuideUI.ViewModel.DishesDetailViewModel.RemoveDisheToListCommand"/>.</summary>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.DishesDetailViewModel.RemoveDisheToListCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CookGuideUI.ViewModel.DishesDetailViewModel.RemoveDisheToList"/>.</summary>
+        </member>
+        <member name="T:CookGuideUI.ViewModel.ForgotPassViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.ForgotPassViewModel.Email">
+            <inheritdoc cref="F:CookGuideUI.ViewModel.ForgotPassViewModel._email"/>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.ForgotPassViewModel.Password">
+            <inheritdoc cref="F:CookGuideUI.ViewModel.ForgotPassViewModel._password"/>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.ForgotPassViewModel.Confirmpassword">
+            <inheritdoc cref="F:CookGuideUI.ViewModel.ForgotPassViewModel._confirmpassword"/>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.ForgotPassViewModel.Otp">
+            <inheritdoc cref="F:CookGuideUI.ViewModel.ForgotPassViewModel._otp"/>
+        </member>
+        <member name="F:CookGuideUI.ViewModel.ForgotPassViewModel.gotoSigninPageCommand">
+            <summary>The backing field for <see cref="P:CookGuideUI.ViewModel.ForgotPassViewModel.GotoSigninPageCommand"/>.</summary>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.ForgotPassViewModel.GotoSigninPageCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CookGuideUI.ViewModel.ForgotPassViewModel.GotoSigninPage"/>.</summary>
+        </member>
+        <member name="F:CookGuideUI.ViewModel.ForgotPassViewModel.sendOTPCommand">
+            <summary>The backing field for <see cref="P:CookGuideUI.ViewModel.ForgotPassViewModel.SendOTPCommand"/>.</summary>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.ForgotPassViewModel.SendOTPCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CookGuideUI.ViewModel.ForgotPassViewModel.SendOTP"/>.</summary>
+        </member>
+        <member name="F:CookGuideUI.ViewModel.ForgotPassViewModel.changePassCommand">
+            <summary>The backing field for <see cref="P:CookGuideUI.ViewModel.ForgotPassViewModel.ChangePassCommand"/>.</summary>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.ForgotPassViewModel.ChangePassCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CookGuideUI.ViewModel.ForgotPassViewModel.ChangePass"/>.</summary>
+        </member>
+        <member name="T:CookGuideUI.ViewModel.HomeViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.HomeViewModel.Dishes">
+            <inheritdoc cref="F:CookGuideUI.ViewModel.HomeViewModel.dishes"/>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.HomeViewModel.Material">
+            <inheritdoc cref="F:CookGuideUI.ViewModel.HomeViewModel.material"/>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.HomeViewModel.SelectDishes">
+            <inheritdoc cref="F:CookGuideUI.ViewModel.HomeViewModel.selectDishes"/>
+        </member>
+        <member name="F:CookGuideUI.ViewModel.HomeViewModel.selectedMaterialCommand">
+            <summary>The backing field for <see cref="P:CookGuideUI.ViewModel.HomeViewModel.SelectedMaterialCommand"/>.</summary>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.HomeViewModel.SelectedMaterialCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:CookGuideUI.ViewModel.HomeViewModel.SelectedMaterial"/>.</summary>
+        </member>
+        <member name="F:CookGuideUI.ViewModel.HomeViewModel.gotoDishesDetailPageCommand">
+            <summary>The backing field for <see cref="P:CookGuideUI.ViewModel.HomeViewModel.GotoDishesDetailPageCommand"/>.</summary>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.HomeViewModel.GotoDishesDetailPageCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:CookGuideUI.ViewModel.HomeViewModel.GotoDishesDetailPage"/>.</summary>
+        </member>
+        <member name="T:CookGuideUI.ViewModel.MyDishesViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.MyDishesViewModel.Dishes">
+            <inheritdoc cref="F:CookGuideUI.ViewModel.MyDishesViewModel.dishes"/>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.MyDishesViewModel.SelectDishes">
+            <inheritdoc cref="F:CookGuideUI.ViewModel.MyDishesViewModel.selectDishes"/>
+        </member>
+        <member name="F:CookGuideUI.ViewModel.MyDishesViewModel.gotoProfilePageCommand">
+            <summary>The backing field for <see cref="P:CookGuideUI.ViewModel.MyDishesViewModel.GotoProfilePageCommand"/>.</summary>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.MyDishesViewModel.GotoProfilePageCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CookGuideUI.ViewModel.MyDishesViewModel.GotoProfilePage"/>.</summary>
+        </member>
+        <member name="F:CookGuideUI.ViewModel.MyDishesViewModel.gotoDishesDetailPageCommand">
+            <summary>The backing field for <see cref="P:CookGuideUI.ViewModel.MyDishesViewModel.GotoDishesDetailPageCommand"/>.</summary>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.MyDishesViewModel.GotoDishesDetailPageCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CookGuideUI.ViewModel.MyDishesViewModel.GotoDishesDetailPage"/>.</summary>
+        </member>
+        <member name="T:CookGuideUI.ViewModel.ProfileViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.ProfileViewModel.NameUser">
+            <inheritdoc cref="F:CookGuideUI.ViewModel.ProfileViewModel.nameUser"/>
+        </member>
+        <member name="F:CookGuideUI.ViewModel.ProfileViewModel.gotoUpdateInfoPageCommand">
+            <summary>The backing field for <see cref="P:CookGuideUI.ViewModel.ProfileViewModel.GotoUpdateInfoPageCommand"/>.</summary>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.ProfileViewModel.GotoUpdateInfoPageCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CookGuideUI.ViewModel.ProfileViewModel.GotoUpdateInfoPage"/>.</summary>
+        </member>
+        <member name="F:CookGuideUI.ViewModel.ProfileViewModel.gotoWishListPageCommand">
+            <summary>The backing field for <see cref="P:CookGuideUI.ViewModel.ProfileViewModel.GotoWishListPageCommand"/>.</summary>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.ProfileViewModel.GotoWishListPageCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CookGuideUI.ViewModel.ProfileViewModel.GotoWishListPage"/>.</summary>
+        </member>
+        <member name="F:CookGuideUI.ViewModel.ProfileViewModel.gotMyDishesPageCommand">
+            <summary>The backing field for <see cref="P:CookGuideUI.ViewModel.ProfileViewModel.GotMyDishesPageCommand"/>.</summary>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.ProfileViewModel.GotMyDishesPageCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CookGuideUI.ViewModel.ProfileViewModel.GotMyDishesPage"/>.</summary>
+        </member>
+        <member name="F:CookGuideUI.ViewModel.ProfileViewModel.gotoChangePassPageCommand">
+            <summary>The backing field for <see cref="P:CookGuideUI.ViewModel.ProfileViewModel.GotoChangePassPageCommand"/>.</summary>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.ProfileViewModel.GotoChangePassPageCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CookGuideUI.ViewModel.ProfileViewModel.GotoChangePassPage"/>.</summary>
+        </member>
+        <member name="F:CookGuideUI.ViewModel.ProfileViewModel.gotoSigninPageCommand">
+            <summary>The backing field for <see cref="P:CookGuideUI.ViewModel.ProfileViewModel.GotoSigninPageCommand"/>.</summary>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.ProfileViewModel.GotoSigninPageCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CookGuideUI.ViewModel.ProfileViewModel.GotoSigninPage"/>.</summary>
+        </member>
+        <member name="T:CookGuideUI.ViewModel.SigninViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.SigninViewModel.Email">
+            <inheritdoc cref="F:CookGuideUI.ViewModel.SigninViewModel.email"/>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.SigninViewModel.Password">
+            <inheritdoc cref="F:CookGuideUI.ViewModel.SigninViewModel.password"/>
+        </member>
+        <member name="F:CookGuideUI.ViewModel.SigninViewModel.signinAppCommand">
+            <summary>The backing field for <see cref="P:CookGuideUI.ViewModel.SigninViewModel.SigninAppCommand"/>.</summary>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.SigninViewModel.SigninAppCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CookGuideUI.ViewModel.SigninViewModel.SigninApp"/>.</summary>
+        </member>
+        <member name="F:CookGuideUI.ViewModel.SigninViewModel.gotoSignupPageCommand">
+            <summary>The backing field for <see cref="P:CookGuideUI.ViewModel.SigninViewModel.GotoSignupPageCommand"/>.</summary>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.SigninViewModel.GotoSignupPageCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CookGuideUI.ViewModel.SigninViewModel.GotoSignupPage"/>.</summary>
+        </member>
+        <member name="F:CookGuideUI.ViewModel.SigninViewModel.gotoForgotPassPageCommand">
+            <summary>The backing field for <see cref="P:CookGuideUI.ViewModel.SigninViewModel.GotoForgotPassPageCommand"/>.</summary>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.SigninViewModel.GotoForgotPassPageCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CookGuideUI.ViewModel.SigninViewModel.GotoForgotPassPage"/>.</summary>
+        </member>
+        <member name="T:CookGuideUI.ViewModel.SignupViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.SignupViewModel.Name">
+            <inheritdoc cref="F:CookGuideUI.ViewModel.SignupViewModel.name"/>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.SignupViewModel.Email">
+            <inheritdoc cref="F:CookGuideUI.ViewModel.SignupViewModel.email"/>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.SignupViewModel.Password">
+            <inheritdoc cref="F:CookGuideUI.ViewModel.SignupViewModel.password"/>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.SignupViewModel.Confirmpass">
+            <inheritdoc cref="F:CookGuideUI.ViewModel.SignupViewModel.confirmpass"/>
+        </member>
+        <member name="F:CookGuideUI.ViewModel.SignupViewModel.gotoSiginPageCommand">
+            <summary>The backing field for <see cref="P:CookGuideUI.ViewModel.SignupViewModel.GotoSiginPageCommand"/>.</summary>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.SignupViewModel.GotoSiginPageCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CookGuideUI.ViewModel.SignupViewModel.GotoSiginPage"/>.</summary>
+        </member>
+        <member name="F:CookGuideUI.ViewModel.SignupViewModel.registerCommand">
+            <summary>The backing field for <see cref="P:CookGuideUI.ViewModel.SignupViewModel.RegisterCommand"/>.</summary>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.SignupViewModel.RegisterCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CookGuideUI.ViewModel.SignupViewModel.Register"/>.</summary>
+        </member>
+        <member name="T:CookGuideUI.ViewModel.UpdateInfoViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.UpdateInfoViewModel.Name">
+            <inheritdoc cref="F:CookGuideUI.ViewModel.UpdateInfoViewModel.name"/>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.UpdateInfoViewModel.Email">
+            <inheritdoc cref="F:CookGuideUI.ViewModel.UpdateInfoViewModel.email"/>
+        </member>
+        <member name="F:CookGuideUI.ViewModel.UpdateInfoViewModel.updateInfoCommand">
+            <summary>The backing field for <see cref="P:CookGuideUI.ViewModel.UpdateInfoViewModel.UpdateInfoCommand"/>.</summary>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.UpdateInfoViewModel.UpdateInfoCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CookGuideUI.ViewModel.UpdateInfoViewModel.UpdateInfo"/>.</summary>
+        </member>
+        <member name="F:CookGuideUI.ViewModel.UpdateInfoViewModel.gotoProfilePageCommand">
+            <summary>The backing field for <see cref="P:CookGuideUI.ViewModel.UpdateInfoViewModel.GotoProfilePageCommand"/>.</summary>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.UpdateInfoViewModel.GotoProfilePageCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CookGuideUI.ViewModel.UpdateInfoViewModel.GotoProfilePage"/>.</summary>
+        </member>
+        <member name="T:CookGuideUI.ViewModel.WishListViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.WishListViewModel.Dishes">
+            <inheritdoc cref="F:CookGuideUI.ViewModel.WishListViewModel.dishes"/>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.WishListViewModel.SelectDishes">
+            <inheritdoc cref="F:CookGuideUI.ViewModel.WishListViewModel.selectDishes"/>
+        </member>
+        <member name="F:CookGuideUI.ViewModel.WishListViewModel.gotoProfilePageCommand">
+            <summary>The backing field for <see cref="P:CookGuideUI.ViewModel.WishListViewModel.GotoProfilePageCommand"/>.</summary>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.WishListViewModel.GotoProfilePageCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CookGuideUI.ViewModel.WishListViewModel.GotoProfilePage"/>.</summary>
+        </member>
+        <member name="F:CookGuideUI.ViewModel.WishListViewModel.gotoDishesDetailPageCommand">
+            <summary>The backing field for <see cref="P:CookGuideUI.ViewModel.WishListViewModel.GotoDishesDetailPageCommand"/>.</summary>
+        </member>
+        <member name="P:CookGuideUI.ViewModel.WishListViewModel.GotoDishesDetailPageCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CookGuideUI.ViewModel.WishListViewModel.GotoDishesDetailPage"/>.</summary>
+        </member>
+        <member name="T:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs">
+            <summary>
+            A helper type providing cached, reusable <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instances
+            for all properties generated with <see cref="T:CommunityToolkit.Mvvm.ComponentModel.ObservablePropertyAttribute"/>.
+            </summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.CurrentPass">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "CurrentPass" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.NewPass">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "NewPass" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.CofirmNewPass">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "CofirmNewPass" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.ImagePath">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "ImagePath" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.NameDishes">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "NameDishes" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Material">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Material" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Steps">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Steps" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.FileImage">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "FileImage" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Dishes">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Dishes" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.DishesAdd">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "DishesAdd" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.DishesRemove">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "DishesRemove" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Email">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Email" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Password">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Password" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Confirmpassword">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Confirmpassword" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Otp">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Otp" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.SelectDishes">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "SelectDishes" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.NameUser">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "NameUser" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Name">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Name" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Confirmpass">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Confirmpass" generated properties.</summary>
+        </member>
+        <member name="T:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs">
+            <summary>
+            A helper type providing cached, reusable <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instances
+            for all properties generated with <see cref="T:CommunityToolkit.Mvvm.ComponentModel.ObservablePropertyAttribute"/>.
+            </summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.CurrentPass">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "CurrentPass" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.NewPass">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "NewPass" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.CofirmNewPass">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "CofirmNewPass" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.ImagePath">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "ImagePath" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.NameDishes">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "NameDishes" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Material">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Material" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Steps">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Steps" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.FileImage">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "FileImage" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Dishes">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Dishes" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.DishesAdd">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "DishesAdd" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.DishesRemove">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "DishesRemove" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Email">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Email" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Password">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Password" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Confirmpassword">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Confirmpassword" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Otp">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Otp" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.SelectDishes">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "SelectDishes" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.NameUser">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "NameUser" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Name">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Name" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Confirmpass">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Confirmpass" generated properties.</summary>
+        </member>
+    </members>
+</doc>

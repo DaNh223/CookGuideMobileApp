@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CookGuideUI.View.ChangePassPage"
+             xmlns:local ="clr-namespace:CookGuideUI.ViewModel"
+             x:DataType="local:ChangePassViewModel"
+             Title="ChangePassPage">
+    <Grid RowDefinitions="60, Auto, Auto, Auto" Margin="20, 0, 20, 0" >
+        <AbsoluteLayout Grid.Row="0" HeightRequest="30" WidthRequest="30" HorizontalOptions="Start">
+            <Frame Padding="0" BorderColor="Transparent" AbsoluteLayout.LayoutBounds="0, 0, 30, 30" >
+                <Image Source="back.png" Aspect="AspectFill" />
+            </Frame>
+            <Button AbsoluteLayout.LayoutBounds="0, 0, 30, 30" Background="Transparent" Command="{Binding GotoProfilePageCommand}" />
+        </AbsoluteLayout>
+
+        <Label Grid.Row="1" Text="ĐỔI MẬT KHẨU" FontSize="20" FontAttributes="Bold" TextColor="#FF8C00" Margin="0, 50, 0, 0" HorizontalTextAlignment="Center"/>
+
+        <StackLayout Grid.Row="2" Orientation="Vertical" Margin="0, 50, 0, 40" Spacing="20">
+            <VerticalStackLayout>
+                <Label Text="Mật khẩu hiện tại" FontSize="16" FontAttributes="Bold" TextColor="#003" Margin="0, 0, 0, 10"/>
+                <Entry Text="{Binding CurrentPass}" Placeholder="Mật khẩu hiện tại..." FontSize="16" IsPassword="True"/>
+            </VerticalStackLayout>
+            <VerticalStackLayout>
+                <Label Text="Mật khẩu mới" FontSize="16" FontAttributes="Bold" TextColor="#003" Margin="0, 0, 0, 10"/>
+                <Entry Text="{Binding NewPass}" Placeholder="Mật khẩu mới..." FontSize="16" IsPassword="True"/>
+            </VerticalStackLayout>
+            <VerticalStackLayout>
+                <Label Text="Xác nhận lại mật khẩu" FontSize="16" FontAttributes="Bold" TextColor="#003" Margin="0, 0, 0, 10"/>
+                <Entry Text="{Binding CofirmNewPass}" Placeholder="Xác nhận lại mật khẩu..." FontSize="16" IsPassword="True"/>
+            </VerticalStackLayout>
+        </StackLayout>
+        <Button Grid.Row="3" Text="Đổi mật khẩu" Background="#ee8833" TextColor="#fff" FontSize="16" FontAttributes="Bold" Command="{Binding ChangePassCommand}"></Button>
+    </Grid>
+</ContentPage>

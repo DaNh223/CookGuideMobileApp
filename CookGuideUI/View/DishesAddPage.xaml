@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CookGuideUI.View.DishesAddPage"
+             xmlns:local="clr-namespace:CookGuideUI.ViewModel"
+             x:DataType="local:DishesAddViewModel"
+             Title="DishesAddPage">
+    <ScrollView>
+        <Grid RowDefinitions="200, Auto, Auto, Auto, Auto" RowSpacing="20">
+            <StackLayout Grid.Row="0" Orientation="Vertical" >
+                <Grid ColumnDefinitions="*" RowDefinitions="200">
+                    <Image Source="{Binding ImagePath}"  Aspect="AspectFill" HeightRequest="200" />
+                    <Image Source="camera.png" HeightRequest="50"/>
+                    <Label Text="Đăng ảnh đại diện món ăn" FontSize="16" FontAttributes="Bold" TextColor="#fff" Margin="0,80,0,0" VerticalOptions="Center" HorizontalOptions="Center"/>
+                    <Button HeightRequest="200" BackgroundColor="Transparent" Command="{Binding GetImageCommand}"/>
+                </Grid>
+            </StackLayout>
+
+            <StackLayout Grid.Row="1" Orientation="Vertical" Spacing="20" Margin="20,0,20,0">
+                <Label Grid.Column="0" Text="TÊN MÓN ĂN" FontSize="20" FontAttributes="Bold" TextColor="#003"/>
+                <Frame CornerRadius="10" BackgroundColor="#fff" BorderColor="#ee8833" Padding="5">
+                    <Entry Text="{Binding NameDishes}" Placeholder="Tên món..." FontSize="16" TextColor="#003"/>
+                </Frame>
+            </StackLayout>
+
+
+            <StackLayout Grid.Row="2" Orientation="Vertical" Margin="20,0,20,0"  Spacing="20">
+                <Label Text="NGUYÊN LIỆU" FontSize="20" FontAttributes="Bold" TextColor="#003"/>
+                <Frame CornerRadius="10" BackgroundColor="#fff" BorderColor="#ee8833">
+                    <Editor Text="{Binding Material}" MinimumHeightRequest="100" 
+                            Placeholder="Nguyên liệu 1 - 100 ml &#10;&#10;Nguyên liệu 2 - 100 gam" 
+                            FontSize="16" TextColor="#003" VerticalOptions="Center"></Editor>
+                </Frame>              
+            </StackLayout>
+
+            <StackLayout Grid.Row="3" Orientation="Vertical" Margin="20,0,20,0" Spacing="20">
+                <Label Text="CÁCH LÀM" FontSize="20" FontAttributes="Bold" TextColor="#003"/>
+                <Frame CornerRadius="10" BackgroundColor="#fff" BorderColor="#ee8833">
+                    <Editor Text="{Binding Steps}" MinimumHeightRequest="300" Placeholder="Bước 1: .... &#10;&#10;Bước 2: ...." FontSize="16" TextColor="#003" VerticalOptions="Center"></Editor>
+                </Frame>
+            </StackLayout>
+
+            <Button Grid.Row="4" Text="Đăng tải" Margin="20" FontSize="16" FontAttributes="Bold" VerticalOptions="Center"  BorderWidth="1" 
+                        BackgroundColor="#ee8833" TextColor="#fff" CornerRadius="10" Command="{Binding AddDishesCommand}"/>
+        </Grid>
+    </ScrollView>
+</ContentPage>
